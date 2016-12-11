@@ -8,3 +8,5 @@ Welcome to the DigitalPictureFrame wiki!
 * Multiple pictures on screen
 * Load from remote location
 * Picture File
+
+[Design]
