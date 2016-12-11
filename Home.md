@@ -9,4 +9,4 @@ Welcome to the DigitalPictureFrame wiki!
 * Load from remote location
 * Picture File
 
-[Design]
+[[Design|Design]]
