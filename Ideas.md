@@ -1,0 +1,1 @@
+* use maven-assembly plug-in to create zip file of distribution.
